@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "gma-logo",
+      "description": "Genius Mind Academy Vietnam Logo",
+      "imageUrl": "https://picsum.photos/seed/gma-academy-logo/400/120",
+      "imageHint": "academy logo"
+    },
+    {
+      "id": "vietqr-placeholder",
+      "description": "VietQR Payment Code",
+      "imageUrl": "https://img.vietqr.io/image/MB-226661368-compact2.jpg?amount=0&addTag=0",
+      "imageHint": "qr code"
+    },
+    {
+      "id": "glowing-brain",
+      "description": "Glowing brain intelligence",
+      "imageUrl": "https://picsum.photos/seed/glowing-brain-ai/1920/1080",
+      "imageHint": "glowing brain"
+    },
+    {
+      "id": "happy-children",
+      "description": "Happy Vietnamese children laughing and playing",
+      "imageUrl": "https://picsum.photos/seed/happy-vietnam-kids/1920/1080",
+      "imageHint": "happy children"
+    }
+  ]
+}
